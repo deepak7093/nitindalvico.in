@@ -1,0 +1,13 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Professional CA Logo with Shield Design -->
+  <!-- Shield background -->
+  <path d="M24 2L8 8v12c0 9 5.5 16.5 16 22 10.5-5.5 16-13 16-22V8L24 2z" fill="#0A2342" stroke="#B8860B" stroke-width="1"/>
+  <!-- Inner decorative circle -->
+  <circle cx="24" cy="18" r="11" fill="none" stroke="#B8860B" stroke-width="1.5"/>
+  <!-- CA Text -->
+  <text x="24" y="24" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#B8860B" text-anchor="middle" letter-spacing="2">CA</text>
+  <!-- Top decorative element -->
+  <path d="M24 6L20 10h8l-4-4z" fill="#B8860B" opacity="0.8"/>
+  <!-- Bottom accent -->
+  <ellipse cx="24" cy="32" rx="8" ry="2" fill="#B8860B" opacity="0.6"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shield/Seal background -->
+  <path d="M24 4L6 10v14c0 8 6 15.5 18 20 12-4.5 18-12 18-20V10L24 4z" fill="#0A2342"/>
+  <!-- Inner circle -->
+  <circle cx="24" cy="20" r="10" fill="#B8860B"/>
+  <!-- CA Text -->
+  <text x="24" y="26" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">CA</text>
+  <!-- Decorative elements -->
+  <path d="M24 8L20 12h8l-4-4z" fill="#B8860B"/>
+</svg>
+
