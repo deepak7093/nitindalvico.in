@@ -31,45 +31,45 @@ function Contact() {
   }
 
   return (
-    <main className="flex-grow container mx-auto px-4 py-16 sm:py-24">
-      <div className="flex flex-col lg:flex-row gap-16 lg:gap-24">
+    <main className="flex-grow container mx-auto px-4 sm:px-6 py-8 sm:py-12 md:py-16 lg:py-24">
+      <div className="flex flex-col lg:flex-row gap-8 sm:gap-12 md:gap-16 lg:gap-24">
         {/* Left Column: Info & Map */}
-        <div className="w-full lg:w-2/5 flex flex-col gap-12">
-          <div className="flex flex-col gap-3">
-            <h1 className="text-primary dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">
+        <div className="w-full lg:w-2/5 flex flex-col gap-8 sm:gap-10 md:gap-12">
+          <div className="flex flex-col gap-2 sm:gap-3">
+            <h1 className="text-primary dark:text-white text-2xl sm:text-3xl md:text-4xl font-black leading-tight tracking-[-0.033em]">
               Contact Our Expert Team
             </h1>
-            <p className="text-[#333333] dark:text-gray-300 text-base font-normal leading-normal">
+            <p className="text-[#333333] dark:text-gray-300 text-sm sm:text-base font-normal leading-normal">
               We're here to help. Reach out for consultations or inquiries, and our expert team will get back to you promptly.
             </p>
           </div>
 
           {/* Contact Info List */}
-          <div className="flex flex-col gap-6">
-            <div className="flex items-center gap-4">
-              <div className="text-accent flex items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 shrink-0 size-12">
-                <span className="material-symbols-outlined">location_on</span>
+          <div className="flex flex-col gap-4 sm:gap-6">
+            <div className="flex items-start sm:items-center gap-3 sm:gap-4">
+              <div className="text-accent flex items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 shrink-0 size-10 sm:size-12">
+                <span className="material-symbols-outlined text-lg sm:text-xl">location_on</span>
               </div>
               <div className="flex flex-col justify-center">
-                <p className="text-primary dark:text-white text-base font-medium leading-normal line-clamp-1">
+                <p className="text-primary dark:text-white text-sm sm:text-base font-medium leading-normal line-clamp-1">
                   Office Address
                 </p>
-                <p className="text-[#333333] dark:text-gray-300 text-sm font-normal leading-normal line-clamp-2">
+                <p className="text-[#333333] dark:text-gray-300 text-xs sm:text-sm font-normal leading-normal line-clamp-2">
                   123 Finance Street, Suite 456, Business Bay, Mumbai, 400001
                 </p>
               </div>
             </div>
 
-            <div className="flex items-center gap-4">
-              <div className="text-accent flex items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 shrink-0 size-12">
-                <span className="material-symbols-outlined">call</span>
+            <div className="flex items-start sm:items-center gap-3 sm:gap-4">
+              <div className="text-accent flex items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 shrink-0 size-10 sm:size-12">
+                <span className="material-symbols-outlined text-lg sm:text-xl">call</span>
               </div>
               <div className="flex flex-col justify-center">
-                <p className="text-primary dark:text-white text-base font-medium leading-normal line-clamp-1">
+                <p className="text-primary dark:text-white text-sm sm:text-base font-medium leading-normal line-clamp-1">
                   Phone Number
                 </p>
                 <a
-                  className="text-[#333333] dark:text-gray-300 text-sm font-normal leading-normal line-clamp-2 hover:underline"
+                  className="text-[#333333] dark:text-gray-300 text-xs sm:text-sm font-normal leading-normal line-clamp-2 hover:underline"
                   href="tel:+912212345678"
                 >
                   +91 22 1234 5678
@@ -77,16 +77,16 @@ function Contact() {
               </div>
             </div>
 
-            <div className="flex items-center gap-4">
-              <div className="text-accent flex items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 shrink-0 size-12">
-                <span className="material-symbols-outlined">mail</span>
+            <div className="flex items-start sm:items-center gap-3 sm:gap-4">
+              <div className="text-accent flex items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 shrink-0 size-10 sm:size-12">
+                <span className="material-symbols-outlined text-lg sm:text-xl">mail</span>
               </div>
               <div className="flex flex-col justify-center">
-                <p className="text-primary dark:text-white text-base font-medium leading-normal line-clamp-1">
+                <p className="text-primary dark:text-white text-sm sm:text-base font-medium leading-normal line-clamp-1">
                   Email Address
                 </p>
                 <a
-                  className="text-[#333333] dark:text-gray-300 text-sm font-normal leading-normal line-clamp-2 hover:underline"
+                  className="text-[#333333] dark:text-gray-300 text-xs sm:text-sm font-normal leading-normal line-clamp-2 hover:underline break-all"
                   href="mailto:inquiries@nitindalvi.com"
                 >
                   inquiries@nitindalvi.com
@@ -96,7 +96,7 @@ function Contact() {
           </div>
 
           {/* Embedded Map */}
-          <div className="w-full h-80 rounded-xl overflow-hidden shadow-sm">
+          <div className="w-full h-64 sm:h-80 rounded-xl overflow-hidden shadow-sm">
             <iframe
               allowFullScreen
               className="w-full h-full border-0"
@@ -110,8 +110,8 @@ function Contact() {
 
         {/* Right Column: Contact Form */}
         <div className="w-full lg:w-3/5">
-          <div className="bg-[#F4F7F6] dark:bg-gray-800/50 p-8 sm:p-12 rounded-xl shadow-lg h-full">
-            <h2 className="text-2xl font-bold text-primary dark:text-white mb-8">
+          <div className="bg-[#F4F7F6] dark:bg-gray-800/50 p-6 sm:p-8 md:p-12 rounded-xl shadow-lg h-full">
+            <h2 className="text-xl sm:text-2xl font-bold text-primary dark:text-white mb-6 sm:mb-8">
               Send Us a Message
             </h2>
             <form onSubmit={handleSubmit} className="space-y-6">

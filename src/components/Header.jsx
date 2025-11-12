@@ -9,16 +9,16 @@ function Header() {
 
   return (
     <header className="sticky top-0 z-50 bg-background-light/80 backdrop-blur-sm border-b border-solid border-b-gray-200/80">
-      <div className="mx-auto flex max-w-[960px] items-center justify-between whitespace-nowrap px-4 py-3">
-        <Link to="/" className="flex items-center gap-4 text-primary">
+      <div className="mx-auto flex max-w-[960px] items-center justify-between whitespace-nowrap px-3 sm:px-4 py-2 sm:py-3">
+        <Link to="/" className="flex items-center gap-2 sm:gap-4 text-primary">
           <div className="flex items-center justify-center">
             <img 
               src="/ca-india-logo.jpg" 
               alt="CA India Logo" 
-              className="h-20 w-auto object-contain"
+              className="h-12 sm:h-16 md:h-20 w-auto object-contain"
             />
           </div>
-          <h2 className="text-primary text-lg font-bold leading-tight tracking-[-0.015em]">
+          <h2 className="text-primary text-sm sm:text-base md:text-lg font-bold leading-tight tracking-[-0.015em] hidden sm:block">
             Nitin Dalvi and Company
           </h2>
         </Link>
